@@ -1,0 +1,16 @@
+.commission-row-open td { background: rgba(201,168,76,0.03); }
+
+.commission-detail {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 1.5rem;
+  padding: 1.25rem 1rem;
+  background: var(--panel);
+  border-top: 1px solid var(--border);
+}
+.commission-detail__desc { }
+.commission-detail__actions { display: flex; flex-direction: column; gap: 0; }
+
+@media (max-width: 768px) {
+  .commission-detail { grid-template-columns: 1fr; }
+}
